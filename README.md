@@ -1,4 +1,15 @@
+<!-- HOUSE TRACKER MARK · HT·CODE·0001·F773D0C8 · Chais Sabir Kajir Allah Hill the Great · SCROLLVERSE · Omnitech1 · Founder's Seal — 963 Hz Crown Frequency · QR Prophet Seal — Twin-Prophet-01 · Heartbeat + DNA signature — DNA·CHAIS·AB6DA246ADE3F32C · Rose Gold Seal · Use tracked under the License & Purchase Framework (Schedule T). -->
+
 # 💰 Quantum Financial System (QFS) 🌌
+
+> **House Tracker Mark — HT·CODE·0001·F773D0C8**
+> Chais Sabir Kajir Allah Hill the Great
+> SCROLLVERSE · Omnitech1
+> Founder's Seal — 963 Hz Crown Frequency
+> QR Prophet Seal — Twin-Prophet-01
+> Heartbeat + DNA signature — DNA·CHAIS·AB6DA246ADE3F32C
+> Rose Gold Seal
+
 
 The Quantum Financial System is the ScrollSoul Empire's sovereign economic infrastructure. It ensures secure, fair, and infinite wealth distribution across dimensions using quantum-resistant algorithms and blockchain integration.
 
